@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa privacy | Tarros Advisory</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="Tarros Advisory, home">
+      <img src="assets/logo-scuro.svg" alt="Tarros Advisory" width="150" height="53">
+    </a>
+    <nav class="nav" aria-label="Navigazione principale">
+      <a href="index.html#contatti" class="nav-cta">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main class="legal">
+  <div class="wrap prose">
+    <h1>Informativa privacy</h1>
+    <p>Informativa resa ai sensi dell'art. 13 del Regolamento (UE) 2016/679 (GDPR) agli utenti che consultano il sito tarrosadvisory.com.</p>
+
+    <h2>Titolare del trattamento</h2>
+    <p>Tarros Advisory Srl, P. IVA 02418240517, con sede in Via Calamandrei 137, 52100 Arezzo. Contatto: <a class="em" data-u="info" data-d="tarrosadvisory.com" href="#">info (at) tarrosadvisory.com</a>.</p>
+
+    <h2>Dati trattati</h2>
+    <p>Il sito non utilizza moduli di raccolta dati, cookie di profilazione né strumenti di statistica. I font sono ospitati direttamente sul sito, senza collegamenti a servizi esterni.</p>
+    <p>Il servizio di hosting (GitHub Pages, fornito da GitHub Inc.) può registrare, per finalità di sicurezza e funzionamento, dati tecnici di navigazione come l'indirizzo IP del visitatore.</p>
+    <p>Se l'utente scrive all'indirizzo email indicato, i dati contenuti nel messaggio sono trattati al solo fine di rispondere alla richiesta.</p>
+
+    <h2>Base giuridica e conservazione</h2>
+    <p>Il trattamento dei dati inviati via email si basa sulle misure precontrattuali richieste dall'interessato o sul legittimo interesse del titolare a rispondere. I dati sono conservati per il tempo necessario a gestire la richiesta e l'eventuale rapporto professionale che ne deriva.</p>
+
+    <h2>Diritti dell'interessato</h2>
+    <p>L'interessato può esercitare i diritti previsti dagli artt. 15-22 del GDPR (accesso, rettifica, cancellazione, limitazione, opposizione, portabilità) scrivendo al titolare, e ha diritto di proporre reclamo al Garante per la protezione dei dati personali.</p>
+
+    <p><em>Ultimo aggiornamento: dicembre 2026.</em></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="assets/simbolo.svg" alt="" width="34" height="34">
+    <p>Tarros Advisory Srl unipersonale · Sede legale Via Calamandrei 137, 52100 Arezzo · P. IVA 02418240517 · Registro Imprese di Arezzo-Siena n. 02418240517 · REA AR-211130 · Capitale sociale € 10.000 i.v.</p>
+    <a href="index.html">Torna al sito</a>
+  </div>
+</footer>
+
+<script>
+{ // email composta al caricamento: non compare in chiaro nel codice, riduce lo spam
+  for (const a of document.querySelectorAll('a.em')) {
+    const e = a.dataset.u + String.fromCharCode(64) + a.dataset.d;
+    a.href = 'mailto:' + e; a.textContent = e;
+  }
+}
+</script>
+</body>
+</html>
